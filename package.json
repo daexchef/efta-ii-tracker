@@ -1,0 +1,14 @@
+{
+  "name": "efta-ii-tracker",
+  "version": "1.0.0",
+  "description": "Dynamic, self-updating tracker for the Epstein Files Transparency Act II (Pub. L. 119-164), DOJ compliance and related lawsuits. Zero dependencies.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "UNLICENSED"
+}

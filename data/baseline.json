@@ -1,0 +1,814 @@
+{
+  "lastUpdated": "Dec 27, 2026",
+  "overview": [
+    {
+      "k": "EFTA II status",
+      "v": "Enacted — Pub. L. 119-164",
+      "n": "Dec 17, 2026, by veto override (House 415–5, Senate 98–1). H.R. 185.",
+      "tone": "law"
+    },
+    {
+      "k": "DOJ public release",
+      "v": "Nearly 3.5M of 6M+ pages",
+      "n": "DOJ figures from its Jan 30, 2026 letter to Congress. No new files posted since EFTA II, per The Guardian (Dec 26).",
+      "tone": "pending"
+    },
+    {
+      "k": "Privilege withholdings",
+      "v": "~200,000 pages",
+      "n": "DOJ: redacted or withheld on deliberative-process, work-product and attorney-client privileges. EFTA II bars common-law privileges.",
+      "tone": "pending"
+    },
+    {
+      "k": "Lawsuits tracked",
+      "v": "5 cases",
+      "n": "4 filed under EFTA II (Blume McGee, Bensky, Oklahoma, McGuire) + Phang (original 2025 Act, on appeal).",
+      "tone": "active"
+    }
+  ],
+  "overviewText": "EFTA II does not set a new calendar deadline for DOJ to publish more records. Instead it narrows what DOJ may withhold, bars reliance on common-law privileges, and gives state attorneys general, victims and Members of Congress a right to sue the Attorney General in federal court. Since enactment, survivors, a state attorney general and a pro se plaintiff have sued; DOJ has said it will contest parts of the law in court; and DOJ and House Democrats are disputing what \"full, unredacted access\" for Members of Congress requires.",
+  "statutes": [
+    {
+      "name": "Epstein Files Transparency Act (EFTA I)",
+      "cite": "Pub. L. 119-38, 139 Stat. 656; H.R. 4405",
+      "facts": [
+        "Signed Nov 19, 2025.",
+        "Required the Attorney General, within 30 days (Dec 19, 2025), to publish in searchable, downloadable form all unclassified DOJ records relating to Epstein, Maxwell and related matters.",
+        "Permitted withholding only for victim personally identifiable information, CSAM, active investigations/prosecutions (narrowly tailored and temporary), images of death/abuse/injury, and properly classified information.",
+        "House passed 427–1; Senate by unanimous consent (per the Oklahoma complaint)."
+      ],
+      "links": [
+        {
+          "label": "GovInfo: Public Law 119-38 (text)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ38/html/PLAW-119publ38.htm"
+        }
+      ]
+    },
+    {
+      "name": "Epstein Files Transparency Act II (EFTA II)",
+      "cite": "Pub. L. 119-164; H.R. 185 (119th Congress)",
+      "facts": [
+        "Sponsor of record: Rep. James P. McGovern (D-MA-2) (GovInfo bill status).",
+        "House passed Dec 1, 2026, 419–4; Senate passed by unanimous consent Dec 2, 2026; presented to the President Dec 4; vetoed Dec 16, 2026.",
+        "Veto overridden Dec 17, 2026: House 415–5 (Roll no. 379), Senate 98–1 (Record Vote 316). Became Public Law No. 119-164 the same day.",
+        "No delayed effective date; took effect on enactment (per the Oklahoma complaint)."
+      ],
+      "links": [
+        {
+          "label": "GovInfo: H.R. 185 enrolled text (enacted text)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/html/BILLS-119hr185enr.htm"
+        },
+        {
+          "label": "GovInfo: H.R. 185 enrolled PDF",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/pdf/BILLS-119hr185enr.pdf"
+        },
+        {
+          "label": "Congress.gov: H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "p": "New § 4(a) — suits by states and victims",
+      "d": "A state attorney general, district attorney or other authorized state officer (for the state or its residents), and a victim (for herself), may sue the Attorney General for unlawful withholding, redaction, delay, removal, concealment, failure to publish, produce, or justify a withholding or redaction. Relief includes declaratory, injunctive and monetary relief, costs and attorney's fees."
+    },
+    {
+      "p": "§ 4(a)(2) — expedition",
+      "d": "\"The court shall advance on the docket and expedite the disposition of a civil action filed under this subsection to the greatest extent practicable.\" The same language appears in § 4(b)(3)(B) for victim-access suits."
+    },
+    {
+      "p": "§ 4(a)(3) — harm / standing",
+      "d": "A state is harmed if it, its residents, or state/local law enforcement suffered harm such as investigative harm, inability to corroborate reports, informational injury, or financial harm over $100 from DOJ noncompliance."
+    },
+    {
+      "p": "§ 4(b) — victim access",
+      "d": "On request, a victim must receive full, unredacted records relating to herself, her parents, siblings or guardians, or the harm she suffered, including FD-302 interview files; other victims' identifying information may be redacted."
+    },
+    {
+      "p": "§ 4(c) — state access to redacted records",
+      "d": "For state investigations or proceedings, DOJ must give state officials full, unredacted access to and copies of records that may be withheld from the public under § 2(c)(1); production \"shall not be limited to in camera review.\""
+    },
+    {
+      "p": "§ 4(d) — classified records",
+      "d": "State officials may get full, unredacted review of classified covered records in a secure facility; DOJ may not refuse access because material is classified."
+    },
+    {
+      "p": "§ 4(e) — congressional access",
+      "d": "On written request of any Member of Congress, DOJ must, within 7 calendar days, provide full, unredacted access to covered records. After a Member's written notice of a violation, DOJ has 30 calendar days to remedy it or give a written justification. Members may then sue."
+    },
+    {
+      "p": "§ 4(f) — penalties",
+      "d": "DOJ, FBI and U.S. Attorney's Office personnel who conceal, destroy, falsify, withhold or misrepresent covered records may be fined or imprisoned under 18 U.S.C. §§ 1001, 1505, 1519 and 2071, if the required intent is shown."
+    },
+    {
+      "p": "New § 2(b)(2) — no common-law privileges",
+      "d": "The Attorney General \"may not invoke any common law privilege, including the deliberative process privilege, attorney-client privilege, attorney work-product privilege, or law enforcement privilege\" to withhold, delay or redact covered records, except as § 2(c) expressly permits."
+    },
+    {
+      "p": "§ 2(c)(1)(E) struck",
+      "d": "Classification is removed as a ground for withholding from public release."
+    },
+    {
+      "p": "§ 2(c)(2) — justification",
+      "d": "\"All redactions\" becomes \"Each redaction\" must be accompanied by a written justification."
+    }
+  ],
+  "expedite": {
+    "quotes": [
+      {
+        "cite": "EFTA II, new § 4(a)(2) (state and victim enforcement suits)",
+        "text": "The court shall advance on the docket and expedite the disposition of a civil action filed under this subsection to the greatest extent practicable."
+      },
+      {
+        "cite": "EFTA II, new § 4(b)(3)(B) (victim access suits)",
+        "text": "The court shall advance on the docket and expedite the disposition of a civil action filed under this paragraph to the greatest extent practicable."
+      }
+    ],
+    "points": [
+      "The clause sets no fixed number of days. It directs courts to expedite \"to the greatest extent practicable,\" so timing depends on each judge.",
+      "EFTA II sets no new deadline for DOJ to publish additional records publicly. ABC News reported that the bill \"does not order the release of additional documents by a certain date.\"",
+      "The only fixed statutory clocks in EFTA II are for Members of Congress: 7 calendar days for unredacted access after a written request, and 30 calendar days to remedy or justify after a written notice of violation (§ 4(e)(1)).",
+      "The 14-day index and 30-day release sought by Oklahoma are relief requested in its complaint, not deadlines written into the statute.",
+      "In Blume McGee, the plaintiff invoked § 4(a)(2) on Dec 22, 2026 to ask that DOJ respond to the complaint within 30 days of service (which the motion gives as Dec 21, 2026) instead of the 60 days in Fed. R. Civ. P. 12(a)(2). No ruling on that motion appeared on the docket as checked."
+    ]
+  },
+  "doj": [
+    {
+      "k": "Pages identified",
+      "v": "More than 6 million",
+      "n": "DOJ: collection \"resulted in more than 6 million pages being identified as potentially responsive.\""
+    },
+    {
+      "k": "Pages released",
+      "v": "Nearly 3.5 million",
+      "n": "DOJ, Jan 30, 2026: \"nearly 3.5 million pages released in compliance with the Act,\" including 2,000+ videos and 180,000 images."
+    },
+    {
+      "k": "Privilege withholdings",
+      "v": "Approx. 200,000 pages",
+      "n": "DOJ: \"approximately 200,000 pages have been redacted or withheld based on various privileges\" (deliberative-process, work-product, attorney-client)."
+    },
+    {
+      "k": "Since EFTA II",
+      "v": "No new public files reported",
+      "n": "The Guardian (Dec 26, 2026): no new files uploaded to DOJ's Epstein library since the new law passed."
+    }
+  ],
+  "dojDetail": [
+    {
+      "h": "DOJ's position",
+      "t": "On Jan 30, 2026 DOJ said its production \"marks the Department's compliance with its production obligations under the Act.\" DOJ says the gap between 6M+ collected pages and ~3.5M released largely reflects duplicates and material outside the Act's scope, and it continues to treat privileged material as excluded. In its Dec 24, 2026 letter to Rep. Garcia, DOJ offered in-person review in its Epstein reading room rather than copies, and said the law requires access for the Member, not production to committee staff (reported by Newsweek, NY Post, The Guardian)."
+    },
+    {
+      "h": "Critics' position",
+      "t": "Oklahoma's complaint alleges DOJ withheld records on grounds the Act does not recognize, including common-law privileges and \"duplicative\" status, and has not justified each redaction. Rep. Garcia says DOJ has shown \"a clear intent to double down on its illegal White House cover-up\" (The Guardian, Dec 26). Rep. Madeleine Dean said records she viewed in the reading room remained redacted (reported by Lawyer Herald)."
+    },
+    {
+      "h": "Litigation pressure",
+      "t": "In Phang v. Blanche, Judge Emmet G. Sullivan granted a preliminary injunction on June 25, 2026; DOJ has appealed. DOJ's Dec 10, 2026 status report said it had no anticipated timing for publishing foreign-language documents. Attorney General Todd Blanche said on Dec 17 that there are \"parts of the statute that we're going to have to fight in court\" (ABC News)."
+    }
+  ],
+  "dojSources": [
+    {
+      "label": "DOJ letter to Congress, Jan 30, 2026 (PDF)",
+      "url": "https://www.justice.gov/opa/media/1426091/dl"
+    },
+    {
+      "label": "DOJ press release: 3.5 million responsive pages",
+      "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+    },
+    {
+      "label": "Oklahoma complaint (quotes DOJ figures)",
+      "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/december/Drummond%20v%20Blanche%20-%20Complaint_filed.pdf"
+    }
+  ],
+  "cases": [
+    {
+      "name": "Blume McGee v. U.S. Department of Justice",
+      "aka": "Lara Blume McGee v. DOJ / Blanche",
+      "number": "1:26-cv-04437",
+      "court": "D.D.C.",
+      "judge": "Emmet G. Sullivan",
+      "filed": "2026-12-17",
+      "law": "EFTA II",
+      "type": "Victim / survivor",
+      "parties": "Plaintiff: Lara Blume McGee (survivor; counsel Democracy Defenders Fund). Defendants: U.S. Department of Justice; Attorney General Todd Blanche.",
+      "status": "Pending — motion to expedite filed",
+      "statusTone": "pending",
+      "summary": "Survivor suit under EFTA II § 4(a)(1) seeking disclosure of Epstein records not previously released. Asks the court to declare DOJ violated EFTA I, enjoin continued withholding, and award relief under EFTA II.",
+      "developments": [
+        "Dec 17, 2026: Complaint filed (Dkt. 1).",
+        "Dec 18, 2026: Clerk flagged noncompliance with LCvR 5.1(c) (party address); errata and sealed motion on plaintiff's address filed; case assigned to Judge Sullivan.",
+        "Dec 21, 2026: Standing order issued. Plaintiff's motion says the complaint was served this day.",
+        "Dec 22, 2026: Plaintiff moved to expedite DOJ's response deadline, citing EFTA II § 4(a)(2), asking for a response within 30 days of service instead of 60 (Dkt. 10). Motion says DOJ did not state a position by Dec 22.",
+        "No ruling on the motion and no DOJ response appeared on CourtListener as checked Dec 27, 2026 (last known filing Dec 22)."
+      ],
+      "links": [
+        {
+          "label": "CourtListener docket",
+          "url": "https://www.courtlistener.com/docket/75536993/blume-mcgee-v-us-department-of-justice/"
+        },
+        {
+          "label": "Complaint (Dkt. 1, PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.1.0.pdf"
+        },
+        {
+          "label": "Motion to expedite (Dkt. 10, PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.10.0.pdf"
+        }
+      ],
+      "id": "blume-mcgee",
+      "docketId": 75536993,
+      "feedUrl": "https://www.courtlistener.com/docket/75536993/feed/",
+      "relatedDockets": []
+    },
+    {
+      "name": "Bensky v. Blanche",
+      "aka": "Bensky, Lacerda & Berisha v. Blanche (individual and class action)",
+      "number": "1:26-cv-11140",
+      "court": "S.D.N.Y.",
+      "judge": "P. Kevin Castel (Magistrate Judge Ona T. Wang designated)",
+      "filed": "2026-12-17",
+      "law": "EFTA II",
+      "type": "Victim / survivor",
+      "parties": "Plaintiffs: Danielle Bensky, Marina Lacerda, Enisa Berisha, individually and on behalf of all others similarly situated (counsel Boies Schiller Flexner; Edwards Henderson). Defendant: Todd Blanche, official capacity.",
+      "status": "Pending — answer due Feb 16, 2027",
+      "statusTone": "pending",
+      "summary": "Proposed class action alleging DOJ failed to redact victims' identifying and sensitive information, exposing survivors. Alleges counsel gave DOJ a list of 350 victims' names to redact on Dec 4, 2025, and DOJ failed to redact 180 of them in at least one document. Seeks damages, removal of records disclosing victims until properly redacted, an injunction against further releases until a special master certifies redactions, and appointment of a special master.",
+      "developments": [
+        "Dec 17, 2026: Individual and class-action complaint filed.",
+        "Dec 18, 2026: Assigned to Judge Castel; summons issued. Blanche served (per Dkt. 7).",
+        "Dec 21, 2026: Summons returned executed; answer due Feb 16, 2027.",
+        "Dec 22, 2026: Order setting initial pretrial conference for Feb 25, 2027, 10:30 a.m., Courtroom 11D.",
+        "Dec 23, 2026: Notices of appearance filed (incl. Bradley J. Edwards for plaintiffs)."
+      ],
+      "links": [
+        {
+          "label": "CourtListener docket",
+          "url": "https://www.courtlistener.com/docket/75536381/bensky-v-blanche/"
+        },
+        {
+          "label": "Complaint (Dkt. 1, PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.679794/gov.uscourts.nysd.679794.1.0.pdf"
+        },
+        {
+          "label": "Initial pretrial conference order (Dkt. 8, PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.679794/gov.uscourts.nysd.679794.8.0.pdf"
+        },
+        {
+          "label": "Civil Rights Litigation Clearinghouse",
+          "url": "https://clearinghouse.net/case/48735/"
+        }
+      ],
+      "id": "bensky",
+      "docketId": 75536381,
+      "feedUrl": "https://www.courtlistener.com/docket/75536381/feed/",
+      "relatedDockets": []
+    },
+    {
+      "name": "State of Oklahoma v. Blanche",
+      "aka": "State of Oklahoma ex rel. Gentner Drummond v. Blanche",
+      "number": "4:26-cv-00800",
+      "court": "N.D. Okla.",
+      "judge": "Susan E. Huntsman",
+      "filed": "2026-12-18",
+      "law": "EFTA II",
+      "type": "State attorney general",
+      "parties": "Plaintiff: State of Oklahoma ex rel. Gentner Drummond, Attorney General. Defendant: Todd Blanche, official capacity.",
+      "status": "Pending — early stage",
+      "statusTone": "pending",
+      "summary": "First state suit under EFTA II. Alleges DOJ violated the Act by withholding records on privilege and \"duplicative\" grounds and failing to justify each redaction; cites a redacted FBI tip about an Oklahoma woman's death in Kiefer, Okla. Seeks declaratory and injunctive relief, including an index of withheld/redacted records within 14 days and public release within 30 days of records not covered by § 2(c)(1). Also pleads APA and mandamus claims.",
+      "developments": [
+        "Dec 18, 2026: Complaint filed (Dkt. 2); appearances, summons issued, magistrate-judge assignment notice.",
+        "Oklahoma AG asked DOJ in writing for unredacted Oklahoma-related records, requesting a response by Dec 31, 2026 (AG press release).",
+        "CourtListener (updated Dec 21) and PacerMonitor show no filings after Dec 18."
+      ],
+      "links": [
+        {
+          "label": "CourtListener docket",
+          "url": "https://www.courtlistener.com/docket/75542651/state-of-oklahoma-v-blanche/"
+        },
+        {
+          "label": "Complaint (Oklahoma AG, PDF)",
+          "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/december/Drummond%20v%20Blanche%20-%20Complaint_filed.pdf"
+        },
+        {
+          "label": "Oklahoma AG press release",
+          "url": "https://content.govdelivery.com/accounts/OKAG/bulletins/436eb30"
+        },
+        {
+          "label": "PacerMonitor docket",
+          "url": "https://www.pacermonitor.com/public/case/68505542/State_of_Oklahoma_v_Blanche"
+        }
+      ],
+      "id": "oklahoma",
+      "docketId": 75542651,
+      "feedUrl": "https://www.courtlistener.com/docket/75542651/feed/",
+      "relatedDockets": []
+    },
+    {
+      "name": "McGuire v. U.S. Department of Justice",
+      "aka": "Jessica Claire McGuire v. DOJ & Blanche (pro se)",
+      "number": "5:26-cv-01050",
+      "court": "E.D.N.C.",
+      "judge": "Richard E. Myers II (referred: Magistrate Judge Robert B. Jones Jr.)",
+      "filed": "2026-12-21",
+      "law": "EFTA II",
+      "type": "Victim / survivor",
+      "parties": "Plaintiff: Jessica Claire McGuire (pro se). Defendants: U.S. Department of Justice; Attorney General Todd Blanche.",
+      "status": "Pending — motion to compel denied as premature",
+      "statusTone": "pending",
+      "summary": "Pro se complaint invoking EFTA II (Pub. L. 119-164), FOIA and the Privacy Act to seek private production of unredacted investigative and victim records concerning the plaintiff.",
+      "developments": [
+        "Dec 21, 2026: Complaint filed with affidavit; summons issued.",
+        "Dec 22, 2026: Plaintiff moved to compel identification of supervising grand jury district and for disclosure or transfer.",
+        "Dec 23, 2026: Magistrate Judge Jones denied the motion as premature."
+      ],
+      "links": [
+        {
+          "label": "CourtListener docket",
+          "url": "https://www.courtlistener.com/docket/75556781/mcguire-v-us-department-of-justice/"
+        },
+        {
+          "label": "Complaint (Dkt. 1, PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nced.233678/gov.uscourts.nced.233678.1.0.pdf"
+        }
+      ],
+      "id": "mcguire",
+      "docketId": 75556781,
+      "feedUrl": "https://www.courtlistener.com/docket/75556781/feed/",
+      "relatedDockets": []
+    },
+    {
+      "name": "Phang v. Blanche",
+      "aka": "Katie Phang v. Todd Blanche",
+      "number": "1:26-cv-01417",
+      "court": "D.D.C.",
+      "judge": "Emmet G. Sullivan",
+      "filed": "2026-04-27",
+      "law": "EFTA I (2025 Act)",
+      "type": "Journalist / member of public",
+      "parties": "Plaintiff: Katie Phang (journalist and legal analyst). Defendant: Todd Blanche, official capacity.",
+      "status": "Pending — DOJ appeals in D.C. Circuit",
+      "statusTone": "appeal",
+      "summary": "Suit under the original 2025 Act and the APA alleging missed deadlines, improper redactions, failure to explain redactions and withheld documents. On June 25, 2026 the court granted a preliminary injunction; later orders addressed compliance, in camera review and foreign-language documents.",
+      "developments": [
+        "Apr 27, 2026: Complaint filed.",
+        "Jun 25, 2026: Preliminary injunction granted (per docket and reporting).",
+        "Aug 24 and Sep 17, 2026: DOJ notices of appeal (D.C. Cir. Nos. 26-5299 and 26-5334, consolidated).",
+        "Sep 16, 2026: Memorandum opinion and order granting plaintiff's motion to compel and denying DOJ's stay motion.",
+        "Oct 28, 2026: D.C. Circuit denied DOJ's motion for stay pending appeal.",
+        "Nov 9, 2026: Orders on in camera review and foreign-language documents; status report ordered for Dec 10.",
+        "Nov 17, 2026: DOJ notice of appeal as to the Nov 9 order (D.C. Cir. No. 26-5389); administrative record filed.",
+        "Dec 4, 2026: DOJ filed opening brief in No. 26-5299 (per DOJ status report).",
+        "Dec 10, 2026: DOJ status report: no anticipated timing yet for publishing foreign-language documents; asked for 30 more days (Jan 11, 2027).",
+        "Dec 31, 2026: Plaintiff's response to DOJ's Rule 12(c) motion for judgment on the pleadings due (docket deadline set Nov 10)."
+      ],
+      "links": [
+        {
+          "label": "CourtListener docket (D.D.C.)",
+          "url": "https://www.courtlistener.com/docket/73246595/phang-v-blanche/"
+        },
+        {
+          "label": "D.C. Cir. No. 26-5299",
+          "url": "https://www.courtlistener.com/docket/74696600/katie-phang-v-todd-blanche/"
+        },
+        {
+          "label": "D.C. Cir. No. 26-5334",
+          "url": "https://www.courtlistener.com/docket/74826096/katie-phang-v-todd-blanche/"
+        },
+        {
+          "label": "D.C. Cir. No. 26-5389",
+          "url": "https://www.courtlistener.com/docket/75147871/katie-phang-v-todd-blanche/"
+        },
+        {
+          "label": "DOJ status report, Dec 10, 2026 (Dkt. 73, PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf"
+        },
+        {
+          "label": "Order on foreign-language documents, Nov 9, 2026 (Dkt. 66, PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.66.0.pdf"
+        }
+      ],
+      "id": "phang",
+      "docketId": 73246595,
+      "feedUrl": "https://www.courtlistener.com/docket/73246595/feed/",
+      "relatedDockets": [
+        {
+          "docketId": 74696600,
+          "label": "D.C. Cir. No. 26-5299",
+          "feedUrl": "https://www.courtlistener.com/docket/74696600/feed/",
+          "url": "https://www.courtlistener.com/docket/74696600/katie-phang-v-todd-blanche/"
+        },
+        {
+          "docketId": 74826096,
+          "label": "D.C. Cir. No. 26-5334",
+          "feedUrl": "https://www.courtlistener.com/docket/74826096/feed/",
+          "url": "https://www.courtlistener.com/docket/74826096/katie-phang-v-todd-blanche/"
+        },
+        {
+          "docketId": 75147871,
+          "label": "D.C. Cir. No. 26-5389",
+          "feedUrl": "https://www.courtlistener.com/docket/75147871/feed/",
+          "url": "https://www.courtlistener.com/docket/75147871/katie-phang-v-todd-blanche/"
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date": "2026-12-30",
+      "label": "Dec 30, 2026",
+      "matter": "Congressional access — Rep. Madeleine Dean",
+      "what": "Reported 7-day deadline for DOJ to provide unredacted access in response to Dean's request, if DOJ received it Dec 23.",
+      "basis": "Lawyer Herald report; request date not independently verified"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "Dec 31, 2026",
+      "matter": "Oklahoma AG request to DOJ",
+      "what": "Date by which Oklahoma asked DOJ to respond to its written request for unredacted Oklahoma-related records.",
+      "basis": "Oklahoma AG press release, Dec 18, 2026"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "Dec 31, 2026",
+      "matter": "Phang v. Blanche",
+      "what": "Plaintiff's response to DOJ's Rule 12(c) motion for judgment on the pleadings due.",
+      "basis": "D.D.C. docket entry of Nov 10, 2026"
+    },
+    {
+      "date": "2027-01-03",
+      "label": "Jan 3, 2027",
+      "matter": "New Congress",
+      "what": "119th Congress ends and 120th begins; Rep. Garcia expected to chair House Oversight, with subpoena power.",
+      "basis": "The Guardian, Dec 26, 2026"
+    },
+    {
+      "date": "2027-01-06",
+      "label": "Jan 6, 2027",
+      "matter": "Phang — D.C. Cir. No. 26-5418",
+      "what": "Non-party appellant Gibbs-Squires's deadline for fee or IFP motion; appeal held in abeyance.",
+      "basis": "D.C. Circuit docket"
+    },
+    {
+      "date": "2027-01-11",
+      "label": "Jan 11, 2027",
+      "matter": "Phang v. Blanche",
+      "what": "Date DOJ proposed for its next status report on foreign-language documents (requested, not confirmed as ordered).",
+      "basis": "DOJ status report, Dec 10, 2026"
+    },
+    {
+      "date": "2027-01-20",
+      "label": "~Jan 20, 2027",
+      "matter": "Blume McGee v. DOJ",
+      "what": "If the court grants the motion to expedite: DOJ response 30 days after Dec 21 service. If not, the ordinary 60-day period would run to about Feb 19, 2027. Calculated; service date taken from plaintiff's motion.",
+      "basis": "Motion to expedite (Dkt. 10)"
+    },
+    {
+      "date": "2027-02-16",
+      "label": "Feb 16, 2027",
+      "matter": "Bensky v. Blanche",
+      "what": "DOJ answer due.",
+      "basis": "Summons returned executed (Dkt. 7)"
+    },
+    {
+      "date": "2027-02-25",
+      "label": "Feb 25, 2027",
+      "matter": "Bensky v. Blanche",
+      "what": "Initial pretrial conference, 10:30 a.m., Courtroom 11D; joint letter due five business days before.",
+      "basis": "Order (Dkt. 8)"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-11-19",
+      "label": "Nov 19, 2025",
+      "cat": "Legislation",
+      "text": "Epstein Files Transparency Act (Pub. L. 119-38) signed; 30-day release deadline follows.",
+      "links": [
+        {
+          "label": "GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ38/html/PLAW-119publ38.htm"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-19",
+      "label": "Dec 19, 2025",
+      "cat": "DOJ",
+      "text": "Statutory deadline. DOJ released an initial, heavily redacted tranche and said more would follow on a rolling basis.",
+      "links": []
+    },
+    {
+      "date": "2026-01-30",
+      "label": "Jan 30, 2026",
+      "cat": "DOJ",
+      "text": "DOJ released over 3 million more pages (nearly 3.5 million total) and told Congress this marked compliance; said 6M+ pages were identified as potentially responsive and ~200,000 pages were withheld or redacted on privileges.",
+      "links": [
+        {
+          "label": "DOJ letter",
+          "url": "https://www.justice.gov/opa/media/1426091/dl"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-27",
+      "label": "Apr 27, 2026",
+      "cat": "Courts",
+      "text": "Katie Phang sued Blanche in D.D.C. (1:26-cv-01417) over compliance with the 2025 Act.",
+      "links": [
+        {
+          "label": "Docket",
+          "url": "https://www.courtlistener.com/docket/73246595/phang-v-blanche/"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-25",
+      "label": "Jun 25, 2026",
+      "cat": "Courts",
+      "text": "Judge Sullivan granted Phang a preliminary injunction.",
+      "links": []
+    },
+    {
+      "date": "2026-09-16",
+      "label": "Sep 16, 2026",
+      "cat": "Courts",
+      "text": "Phang: court granted plaintiff's motion to compel and denied DOJ's stay motion; DOJ appealed Sep 17.",
+      "links": []
+    },
+    {
+      "date": "2026-10-28",
+      "label": "Oct 28, 2026",
+      "cat": "Courts",
+      "text": "D.C. Circuit denied DOJ's motion for stay pending appeal in Phang.",
+      "links": []
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Dec 1, 2026",
+      "cat": "Legislation",
+      "text": "House passed H.R. 185 (EFTA II), 419–4.",
+      "links": []
+    },
+    {
+      "date": "2026-12-02",
+      "label": "Dec 2, 2026",
+      "cat": "Legislation",
+      "text": "Senate passed H.R. 185 without amendment by unanimous consent.",
+      "links": []
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Dec 10, 2026",
+      "cat": "Courts",
+      "text": "Phang: DOJ status report said it had no anticipated timing for publishing foreign-language documents.",
+      "links": [
+        {
+          "label": "Status report",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Dec 16, 2026",
+      "cat": "Legislation",
+      "text": "President vetoed H.R. 185.",
+      "links": []
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Dec 17, 2026",
+      "cat": "Legislation",
+      "text": "Congress overrode the veto (House 415–5, Senate 98–1); EFTA II became Pub. L. 119-164. AG Blanche said DOJ would fight parts of the law in court. Blume McGee (D.D.C.) and Bensky (S.D.N.Y.) filed suit. Rep. Garcia requested records under the new congressional-access provision.",
+      "links": [
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Dec 18, 2026",
+      "cat": "Courts",
+      "text": "Oklahoma sued Blanche in N.D. Okla. (4:26-cv-00800). California AG Bonta sent DOJ a demand letter for California-related materials, noting EFTA II's path to sue.",
+      "links": [
+        {
+          "label": "Oklahoma AG",
+          "url": "https://content.govdelivery.com/accounts/OKAG/bulletins/436eb30"
+        },
+        {
+          "label": "California AG",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-demands-wrongfully-withheld-materials-under-epstein-files"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Dec 21, 2026",
+      "cat": "Courts",
+      "text": "Pro se plaintiff Jessica McGuire sued DOJ and Blanche in E.D.N.C. (5:26-cv-01050) under EFTA II, FOIA and the Privacy Act.",
+      "links": [
+        {
+          "label": "Docket",
+          "url": "https://www.courtlistener.com/docket/75556781/mcguire-v-us-department-of-justice/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Dec 22, 2026",
+      "cat": "Courts",
+      "text": "Blume McGee moved to expedite DOJ's response. Bensky: initial pretrial conference set for Feb 25, 2027.",
+      "links": []
+    },
+    {
+      "date": "2026-12-24",
+      "label": "Dec 24, 2026",
+      "cat": "DOJ",
+      "text": "Seven-day period on Rep. Garcia's Dec 17 request ended. DOJ responded by letter offering reading-room access; Garcia accused DOJ of defiance.",
+      "links": [
+        {
+          "label": "Newsweek",
+          "url": "https://www.newsweek.com/top-democrat-accuses-trumps-doj-of-defying-new-epstein-files-law-12874347"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Dec 26, 2026",
+      "cat": "DOJ",
+      "text": "The Guardian: no new files uploaded to DOJ's Epstein library since EFTA II passed; Democrats pressing DOJ.",
+      "links": []
+    }
+  ],
+  "directory": [
+    {
+      "group": "Statutes & legislative records",
+      "items": [
+        {
+          "label": "GovInfo: H.R. 185 enrolled text (EFTA II as enacted)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/html/BILLS-119hr185enr.htm"
+        },
+        {
+          "label": "GovInfo: H.R. 185 enrolled PDF",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/pdf/BILLS-119hr185enr.pdf"
+        },
+        {
+          "label": "GovInfo: H.R. 185 bill details",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr185enr"
+        },
+        {
+          "label": "GovInfo: H.R. 185 bill status XML (actions, votes, Pub. L. 119-164)",
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml"
+        },
+        {
+          "label": "Congress.gov: H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        {
+          "label": "GovInfo: Public Law 119-38 (EFTA I, 2025)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ38/html/PLAW-119publ38.htm"
+        }
+      ]
+    },
+    {
+      "group": "Court dockets (CourtListener)",
+      "items": [
+        {
+          "label": "Blume McGee v. DOJ, 1:26-cv-04437 (D.D.C.)",
+          "url": "https://www.courtlistener.com/docket/75536993/blume-mcgee-v-us-department-of-justice/"
+        },
+        {
+          "label": "Bensky v. Blanche, 1:26-cv-11140 (S.D.N.Y.)",
+          "url": "https://www.courtlistener.com/docket/75536381/bensky-v-blanche/"
+        },
+        {
+          "label": "State of Oklahoma v. Blanche, 4:26-cv-00800 (N.D. Okla.)",
+          "url": "https://www.courtlistener.com/docket/75542651/state-of-oklahoma-v-blanche/"
+        },
+        {
+          "label": "McGuire v. DOJ, 5:26-cv-01050 (E.D.N.C.)",
+          "url": "https://www.courtlistener.com/docket/75556781/mcguire-v-us-department-of-justice/"
+        },
+        {
+          "label": "Phang v. Blanche, 1:26-cv-01417 (D.D.C.)",
+          "url": "https://www.courtlistener.com/docket/73246595/phang-v-blanche/"
+        },
+        {
+          "label": "Phang appeal, D.C. Cir. No. 26-5299",
+          "url": "https://www.courtlistener.com/docket/74696600/katie-phang-v-todd-blanche/"
+        }
+      ]
+    },
+    {
+      "group": "Court filings",
+      "items": [
+        {
+          "label": "Blume McGee complaint (PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.1.0.pdf"
+        },
+        {
+          "label": "Blume McGee motion to expedite (PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.10.0.pdf"
+        },
+        {
+          "label": "Bensky complaint (PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.679794/gov.uscourts.nysd.679794.1.0.pdf"
+        },
+        {
+          "label": "Oklahoma complaint (PDF)",
+          "url": "https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/december/Drummond%20v%20Blanche%20-%20Complaint_filed.pdf"
+        },
+        {
+          "label": "McGuire complaint (PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nced.233678/gov.uscourts.nced.233678.1.0.pdf"
+        },
+        {
+          "label": "Phang DOJ status report, Dec 10, 2026 (PDF)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf"
+        }
+      ]
+    },
+    {
+      "group": "DOJ & state officials",
+      "items": [
+        {
+          "label": "DOJ letter to Congress, Jan 30, 2026 (PDF)",
+          "url": "https://www.justice.gov/opa/media/1426091/dl"
+        },
+        {
+          "label": "DOJ press release: 3.5 million responsive pages",
+          "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+        },
+        {
+          "label": "Oklahoma AG: Drummond sues DOJ (Dec 18, 2026)",
+          "url": "https://content.govdelivery.com/accounts/OKAG/bulletins/436eb30"
+        },
+        {
+          "label": "California AG: Bonta demands withheld materials (Dec 18, 2026)",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-demands-wrongfully-withheld-materials-under-epstein-files"
+        }
+      ]
+    },
+    {
+      "group": "News summaries",
+      "items": [
+        {
+          "label": "ABC News: Congress overrides veto of 2nd Epstein Files Transparency Act (Dec 17)",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        },
+        {
+          "label": "CBS News: House and Senate override veto (Dec 17)",
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        },
+        {
+          "label": "ABC News: Epstein victims sue under new law; Rep. Garcia demands records (Dec 18)",
+          "url": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339"
+        },
+        {
+          "label": "New York Post: DOJ rebuffs Garcia request (Dec 25)",
+          "url": "https://nypost.com/2026/12/25/us-news/doj-rebuffs-incoming-dem-oversight-chairmans-performative-epstein-files-request-in-pointed-response/"
+        },
+        {
+          "label": "Newsweek: Top Democrat accuses DOJ of defying new Epstein files law",
+          "url": "https://www.newsweek.com/top-democrat-accuses-trumps-doj-of-defying-new-epstein-files-law-12874347"
+        },
+        {
+          "label": "Civil Rights Litigation Clearinghouse: Bensky v. Blanche",
+          "url": "https://clearinghouse.net/case/48735/"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "GovInfo's compiled Public Law 119-164 page was not yet available when checked (it returned a \"Page Not Found\" page). The enacted text is cited from the enrolled H.R. 185 on GovInfo, which is the text as passed by both chambers.",
+    "Congress.gov pages returned HTTP 403 to automated checks (bot protection), so they could not be loaded directly; bill actions, votes and the public law number were confirmed from GovInfo's official bill-status XML instead.",
+    "Docket snapshots: CourtListener showed last known filings of Dec 22 (Blume McGee), Dec 23 (Bensky, McGuire, Phang) and Dec 18 (Oklahoma). Later filings may exist on PACER but not yet in RECAP.",
+    "No DOJ response or ruling on the Blume McGee motion to expedite was visible. The Dec 21 service date comes from the plaintiff's motion.",
+    "The ~Jan 20 and ~Feb 19, 2027 response dates for Blume McGee are calculated from the service date and are not court-ordered deadlines.",
+    "Rep. Dean's request date and the Dec 30 deadline come from a secondary report (Lawyer Herald) and were not confirmed against the letter itself.",
+    "DOJ's Dec 24 letter to Rep. Garcia was not located as a primary document; its contents are described from news reports (Newsweek, NY Post, The Guardian, Lawyer Herald).",
+    "The breakdown of the roughly 2.5 million unreleased pages (duplicates, CSAM, victim privacy, active investigations, privileges) is disputed; DOJ has not published a page-level accounting that was located.",
+    "CourtListener lists the Oklahoma case as \"State of Oklahoma v. Blanche\"; the complaint caption reads \"State of Oklahoma ex rel. Gentner Drummond.\" The docket number is 4:26-cv-00800 (judge initials -SH on filings).",
+    "Other states may send demands or sue later; only California's demand letter (not a lawsuit) was found besides Oklahoma's suit."
+  ],
+  "liveSources": {
+    "govinfo": {
+      "bill": "H.R. 185",
+      "congress": 119,
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml",
+      "detailsUrl": "https://www.govinfo.gov/app/details/BILLS-119hr185enr"
+    },
+    "news": {
+      "label": "Google News RSS search: \"Epstein Files Transparency Act\"",
+      "url": "https://news.google.com/rss/search?q=%22Epstein+Files+Transparency+Act%22&hl=en-US&gl=US&ceid=US:en",
+      "maxItems": 10
+    }
+  }
+}
