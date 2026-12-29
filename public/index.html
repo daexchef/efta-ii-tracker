@@ -26,6 +26,12 @@
   a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
   a:hover { text-decoration-thickness: 2px; }
   header.site { position: sticky; top: 0; z-index: 100; background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  @media (max-width: 760px) {
+    header.site { transition: transform .25s ease; will-change: transform; }
+    header.site.hdr-hidden { transform: translateY(-100%); box-shadow: none; }
+    section { scroll-margin-top: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) { header.site { transition: none; } }
   .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
   .top { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; justify-content: space-between; padding: 22px 0 10px; }
   h1 { font-size: 1.7rem; margin: 0 0 4px; line-height: 1.2; }
@@ -813,6 +819,29 @@ document.addEventListener("DOMContentLoaded", async () => {
 });
 
 
+(function autoHideHeaderOnPhone() {
+  const hdr = document.querySelector('header.site');
+  if (!hdr) return;
+  const mq = window.matchMedia('(max-width: 760px)');
+  let lastY = window.scrollY, ticking = false, navJump = false;
+  const update = () => {
+    ticking = false;
+    const y = window.scrollY;
+    if (!mq.matches || y < 80) { hdr.classList.remove('hdr-hidden'); lastY = y; return; }
+    if (navJump) { hdr.classList.add('hdr-hidden'); lastY = y; return; }
+    const dy = y - lastY;
+    if (dy > 6) hdr.classList.add('hdr-hidden');
+    else if (dy < -6) hdr.classList.remove('hdr-hidden');
+    if (Math.abs(dy) > 6) lastY = y;
+  };
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  hdr.querySelectorAll('nav.toc a').forEach(a => a.addEventListener('click', () => {
+    if (!mq.matches) return;
+    navJump = true; hdr.classList.add('hdr-hidden');
+    setTimeout(() => { navJump = false; lastY = window.scrollY; }, 900);
+  }));
+  hdr.addEventListener('focusin', () => hdr.classList.remove('hdr-hidden'));
+})();
 (function syncHeaderOffset() {
   const hdr = document.querySelector('header.site');
   if (!hdr) return;
